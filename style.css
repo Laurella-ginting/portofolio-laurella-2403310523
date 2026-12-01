@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  color: #1f2937;
+  background-color: #f4f7f6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+/* Header dengan Gradien Emerald Teal Modern & Pola Sudut Melengkung */
+.hero {
+  background: linear-gradient(135deg, #064e3b 0%, #0f766e 55%, #115e59 100%);
+  color: #ffffff;
+  padding: 4rem 0 4.5rem 0;
+  text-align: center;
+  border-bottom-left-radius: 36px;
+  border-bottom-right-radius: 36px;
+  box-shadow: 0 10px 25px rgba(6, 78, 59, 0.15);
+}
+
+/* Bentuk Foto Profil: Squircle (Kotak Membulat Elegan) dengan Bingkai Emas Lembut */
+.profile-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 28px;
+  object-fit: cover;
+  border: 4px solid #fcd34d;
+  outline: 4px solid rgba(255, 255, 255, 0.2);
+  outline-offset: 4px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+  margin-bottom: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.04) rotate(1deg);
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.6rem;
+}
+
+/* Bentuk & Warna Badge NIM di Bawah Nama */
+.nim-badge {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #78350f;
+  padding: 0.4rem 1.2rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  margin-bottom: 1.15rem;
+}
+
+.subtitle {
+  max-width: 640px;
+  margin: 0 auto;
+  color: #d1fae5;
+  font-size: 1.05rem;
+}
+
+/* Section Umum */
+.section {
+  padding: 2.75rem 0 1.5rem 0;
+}
+
+.section h2 {
+  font-size: 1.55rem;
+  color: #064e3b;
+  margin-bottom: 1.1rem;
+  position: relative;
+  display: inline-block;
+}
+
+/* Keterampilan Teknis: Bentuk Pill dengan Aksen Kiri */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-tag {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0d9488;
+  color: #1f2937;
+  padding: 0.55rem 1.1rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.04);
+  transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+  background-color: #f0fdfa;
+  border-color: #0d9488;
+  transform: translateY(-2px);
+}
+
+/* Header Proyek & Tombol Filter */
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  background-color: #e2e8f0;
+  padding: 0.35rem;
+  border-radius: 14px;
+}
+
+.filter-btn {
+  padding: 0.5rem 1.15rem;
+  border: none;
+  background-color: transparent;
+  color: #475569;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+  color: #0f766e;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.filter-btn.active {
+  background-color: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(15, 118, 110, 0.3);
+}
+
+.filter-status {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+/* Grid & Bentuk Kartu Proyek */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.6rem;
+}
+
+.project-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(6, 78, 59, 0.12);
+}
+
+.project-card.hidden {
+  display: none;
+}
+
+.card-banner {
+  height: 115px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  font-size: 0.95rem;
+}
+
+/* Warna Banner Tiap Kategori */
+.banner-web {
+  background: linear-gradient(135deg, #0d9488, #2dd4bf);
+}
+
+.banner-desain {
+  background: linear-gradient(135deg, #d97706, #fbbf24);
+}
+
+.banner-prog {
+  background: linear-gradient(135deg, #1e293b, #475569);
+}
+
+.card-body {
+  padding: 1.4rem;
+}
+
+.category-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #0f766e;
+  background-color: #ccfbf1;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.65rem;
+}
+
+.card-body h3 {
+  font-size: 1.18rem;
+  margin-bottom: 0.55rem;
+  color: #0f172a;
+}
+
+.card-body p {
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2.2rem 0;
+  margin-top: 3rem;
+  background-color: #064e3b;
+  color: #a7f3d0;
+  font-size: 0.92rem;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+/* Tampilan Responsif untuk Layar HP */
+@media (max-width: 600px) {
+  .hero {
+    padding: 2.75rem 0 3.25rem 0;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+  }
+
+  .profile-photo {
+    width: 110px;
+    height: 110px;
+    border-radius: 22px;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .filter-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .filter-btn {
+    padding: 0.45rem 0.85rem;
+    font-size: 0.85rem;
+  }
+}
